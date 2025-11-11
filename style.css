@@ -1,0 +1,201 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  color: #3b2f2f;
+  background-color: #fffaf2;
+}
+
+
+:root {
+  --bege-claro: #f9f4ef;
+  --bege-escuro: #e4c9a1;
+  --marrom-claro: #a47c48;
+  --dourado: #d4af37;
+  --branco: #ffffff;
+}
+
+
+.hero {
+  background: linear-gradient(rgba(163,125,73,0.6), rgba(163,125,73,0.6)),
+              url("https://images.unsplash.com/photo-1605540437802-99d29b8e61c5?auto=format&fit=crop&w=1600&q=80") center/cover no-repeat;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: var(--branco);
+}
+
+.hero-content {
+  background: rgba(0, 0, 0, 0.5);
+  padding: 30px;
+  border-radius: 10px;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+  color: var(--dourado);
+}
+
+.hero p {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+}
+
+.btn {
+  background-color: var(--dourado);
+  color: var(--branco);
+  padding: 12px 24px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background-color: var(--marrom-claro);
+}
+
+
+.sobre .container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 10%;
+  gap: 40px;
+}
+
+.foto-sobre {
+  width: 350px;
+  border-radius: 50%;
+  border: 5px solid var(--dourado);
+}
+
+.texto-sobre h2 {
+  color: var(--marrom-claro);
+  margin-bottom: 15px;
+}
+
+
+.servicos {
+  background-color: var(--bege-claro);
+  text-align: center;
+  padding: 60px 10%;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  margin-top: 30px;
+}
+
+.card {
+  background-color: var(--branco);
+  padding: 20px;
+  border-radius: 10px;
+  width: 260px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  border-top: 4px solid var(--dourado);
+}
+
+
+.diferenciais {
+  padding: 60px 10%;
+  text-align: center;
+  background-color: var(--bege-escuro);
+  color: var(--branco);
+}
+
+.beneficios {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  margin-top: 30px;
+}
+
+.beneficio {
+  background-color: rgba(255,255,255,0.1);
+  padding: 20px;
+  border-radius: 10px;
+  width: 280px;
+  border: 1px solid var(--dourado);
+}
+
+
+.contato {
+  background-color: var(--bege-claro);
+  padding: 60px 10%;
+  text-align: center;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  max-width: 500px;
+  margin: 0 auto;
+  gap: 15px;
+}
+
+input, textarea {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+button {
+  background-color: var(--dourado);
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: var(--marrom-claro);
+}
+
+
+footer {
+  background-color: var(--marrom-claro);
+  color: var(--branco);
+  text-align: center;
+  padding: 20px;
+}
+
+footer a {
+  color: var(--dourado);
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+
+@media (max-width: 768px) {
+  .sobre .container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .foto-sobre {
+    width: 70%;
+  }
+
+  .cards, .beneficios {
+    flex-direction: column;
+    align-items: center;
+  }
+}
